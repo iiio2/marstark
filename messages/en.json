@@ -6,7 +6,11 @@
     "description": "Huurbaken buys rented homes and apartment buildings directly from their owners. Your tenants simply stay."
   },
   "common": {
-    "skipToContent": "Skip to content"
+    "skipToContent": "Skip to content",
+    "stepLabel": "Step {n}",
+    "callUs": "Prefer to call?",
+    "orEmail": "or email",
+    "fictionalNote": "Huurbaken is a fictional company. All details on this website are test data."
   },
   "nav": {
     "homeLabel": "Huurbaken, go to the home page",
@@ -21,6 +25,15 @@
         "short": "EN",
         "name": "English"
       }
+    },
+    "mainLabel": "Main menu",
+    "menuOpen": "Menu",
+    "menuClose": "Close",
+    "links": {
+      "howItWorks": "How it works",
+      "whatWeBuy": "What we buy",
+      "about": "About us",
+      "faq": "FAQ"
     }
   },
   "home": {
@@ -34,7 +47,71 @@
       "fullForm": {
         "text": "Would you like to tell us more about your property right away?",
         "link": "Fill in the full form"
+      },
+      "eyebrow": "For owners of rented property",
+      "points": [
+        "Your tenants stay and their leases continue",
+        "A written offer, without obligation or cost",
+        "From a single home to an entire portfolio"
+      ],
+      "formTitle": "Request an offer, without obligation",
+      "formIntro": "Three details are enough to get started."
+    },
+    "steps": {
+      "eyebrow": "How it works",
+      "title": "Four steps to the notary",
+      "intro": "No estate agent, no viewings with strangers, no uncertainty about financing.",
+      "link": "Read how it works"
+    },
+    "benefits": {
+      "title": "Why owners sell to us",
+      "items": [
+        {
+          "title": "Sell with tenants in place",
+          "text": "A sale does not end a tenancy. We take over the agreements as they are. Nobody has to move."
+        },
+        {
+          "title": "One point of contact",
+          "text": "You deal with the same adviser from start to finish. No intermediaries, no being passed around."
+        },
+        {
+          "title": "Certainty of sale",
+          "text": "We buy with our own capital. There is no financing condition that could make the sale fall through."
+        },
+        {
+          "title": "No costs for you",
+          "text": "We pay for the valuation, the legal checks and the notary. You pay no commission."
+        }
+      ]
+    },
+    "trust": {
+      "title": "What you can count on",
+      "intro": "Clear agreements, from the first conversation.",
+      "facts": {
+        "response": {
+          "value": "2",
+          "label": "working days until our first call"
+        },
+        "offer": {
+          "value": "10",
+          "label": "working days after the viewing you have a written offer"
+        },
+        "costs": {
+          "label": "costs for you: we pay the valuation and the notary"
+        },
+        "units": {
+          "label": "homes in one portfolio is no problem for us"
+        }
       }
+    },
+    "types": {
+      "title": "What we buy",
+      "intro": "Homes that are let, partly let or empty. Across the Netherlands and in parts of Germany.",
+      "link": "See what we buy"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "link": "All questions and answers"
     }
   },
   "sell": {
@@ -43,7 +120,17 @@
       "description": "Tell us about your rented home or building. We will contact you within two working days."
     },
     "title": "Get an offer for your rented property",
-    "intro": "Fill in the form. We review your details and contact you within two working days. No obligation and no cost."
+    "intro": "Fill in the form. We review your details and contact you within two working days. No obligation and no cost.",
+    "eyebrow": "Get an offer",
+    "aside": {
+      "title": "What happens next",
+      "points": [
+        "An adviser calls you within two working days",
+        "Together we arrange a viewing",
+        "You receive a written offer, without obligation"
+      ],
+      "privacy": "We only use your details to contact you about your property."
+    }
   },
   "thankYou": {
     "meta": {
@@ -52,7 +139,26 @@
     },
     "title": "Thank you, we have received your details",
     "intro": "One of our advisers will contact you within two working days.",
-    "backHome": "Back to the home page"
+    "backHome": "Back to the home page",
+    "next": {
+      "title": "What happens now",
+      "items": [
+        {
+          "title": "We review your details",
+          "text": "An adviser reads your request and looks up information about the location."
+        },
+        {
+          "title": "We call you",
+          "text": "Within two working days we get in touch, at the time you indicated."
+        },
+        {
+          "title": "Viewing and offer",
+          "text": "If the property is a good fit, we arrange a viewing. A written offer follows."
+        }
+      ]
+    },
+    "contact": "Questions in the meantime? Call {phone} or email {email}.",
+    "learnMore": "Read how it works"
   },
   "privacy": {
     "meta": {
@@ -209,5 +315,332 @@
       "invalidOption": "Choose one of the options.",
       "consentRequired": "Please give your consent so we can process your details."
     }
+  },
+  "footer": {
+    "tagline": "We buy rented homes and buildings directly from their owners. Your tenants simply stay.",
+    "navTitle": "Huurbaken",
+    "legalTitle": "Legal",
+    "contactTitle": "Contact",
+    "hours": "Monday to Friday, 9:00 to 17:00",
+    "privacy": "Privacy policy",
+    "imprint": "Imprint",
+    "sell": "Get an offer",
+    "copyright": "© Huurbaken (fictional)"
+  },
+  "ctaBand": {
+    "title": "Curious what your property is worth to us?",
+    "text": "Leave your details and you will hear from us within two working days. No obligation and no cost.",
+    "button": "Get an offer"
+  },
+  "process": {
+    "steps": [
+      {
+        "title": "Introduction",
+        "short": "You leave your details. Within two working days we call you for a first conversation.",
+        "long": "You fill in the form or give us a call. An adviser contacts you within two working days and asks a few questions about the property, the tenants and what you would like. That way we quickly know whether we can help.",
+        "duration": "Within 2 working days"
+      },
+      {
+        "title": "Valuation",
+        "short": "We look at the property and the tenancy agreements. Your tenants will hardly notice.",
+        "long": "We arrange a viewing at a time that suits you. We look at the condition of the property, the tenancy agreements and the rental income. Your tenants do not need to prepare anything. We pay for the valuation.",
+        "duration": "1 to 2 weeks"
+      },
+      {
+        "title": "Offer",
+        "short": "You receive a written offer with a clear explanation. Without obligation.",
+        "long": "Within ten working days of the viewing you receive a written offer. We explain how we arrived at it. Take the time you need. If you say no, it costs you nothing.",
+        "duration": "Within 10 working days"
+      },
+      {
+        "title": "Notary",
+        "short": "If you accept, the notary handles the transfer. On a date that suits you.",
+        "long": "Once you agree, we sign a purchase agreement. The notary takes care of the transfer and the payment. The tenancy agreements continue unchanged; we inform the tenants together with you.",
+        "duration": "Often 6 to 8 weeks"
+      }
+    ]
+  },
+  "howItWorks": {
+    "meta": {
+      "title": "How it works",
+      "description": "From first conversation to notary in four steps. This is how you sell your rented property to Huurbaken."
+    },
+    "eyebrow": "How it works",
+    "title": "From first conversation to notary",
+    "intro": "Selling a rented property does not have to be complicated. This is how it works with us, step by step.",
+    "durationLabel": "Timeline",
+    "tenants": {
+      "title": "What about your tenants?",
+      "text": "Tenants keep all their rights. A sale does not end a tenancy: the agreement transfers to us with all its terms.",
+      "points": [
+        "The same rent and the same terms",
+        "We inform the tenants together with you, in a personal letter",
+        "A dedicated contact for maintenance from the day of transfer"
+      ]
+    },
+    "costs": {
+      "title": "What does it cost you?",
+      "text": "Nothing. We pay for the valuation, the legal checks and the notary. If you decline our offer, you owe us nothing."
+    }
+  },
+  "whatWeBuy": {
+    "meta": {
+      "title": "What we buy",
+      "description": "Huurbaken buys rented family homes, flats, apartment buildings, portfolios and mixed-use properties."
+    },
+    "eyebrow": "What we buy",
+    "title": "From a single rented home to a complete portfolio",
+    "intro": "We buy homes that are let, partly let or empty. Even when maintenance is overdue.",
+    "types": [
+      {
+        "title": "Single rented homes",
+        "text": "Houses and flats, even if you only let one.",
+        "points": [
+          "Private and social rent",
+          "Also with outstanding maintenance"
+        ]
+      },
+      {
+        "title": "Portfolios",
+        "text": "Several homes at different addresses, sold in one go.",
+        "points": [
+          "One offer for the whole",
+          "Spread across several towns"
+        ]
+      },
+      {
+        "title": "Apartment buildings",
+        "text": "Whole buildings, whether or not they are split into separate titles.",
+        "points": [
+          "Also with an owners' association",
+          "Fully or partly let"
+        ]
+      },
+      {
+        "title": "Mixed-use properties",
+        "text": "Homes above a shop or office. We buy the building as a whole.",
+        "points": [
+          "Residential and commercial together",
+          "Existing leases continue"
+        ]
+      }
+    ],
+    "range": {
+      "title": "To give you an idea",
+      "text": "We make offers on single homes from {min} and on buildings and portfolios up to {max} or more. There is no limit on the number of homes: even {units} units in one go is possible."
+    },
+    "criteria": {
+      "title": "What we look at",
+      "items": [
+        "The location and condition of the property",
+        "The tenancy agreements and rental income",
+        "The maintenance needed in the coming years",
+        "Any arrangements with an owners' association or the municipality"
+      ]
+    },
+    "notBuy": {
+      "title": "What we do not buy",
+      "items": [
+        "Building land and projects that are yet to be built",
+        "Properties without a residential use, such as offices or warehouses only",
+        "Holiday homes and holiday parks"
+      ]
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "About us",
+      "description": "Huurbaken buys rented property directly from its owners. Learn who we are and what we stand for."
+    },
+    "eyebrow": "About us",
+    "title": "A fixed point for landlords",
+    "intro": "We buy rented homes from private owners and small investors. Calmly, fairly and with respect for the tenants.",
+    "story": {
+      "title": "Our story",
+      "paragraphs": [
+        "Many owners have let a home or a small building for years. One day they want to sell: to retire, to divide an inheritance or because managing it takes too much time.",
+        "With tenants in place, that is difficult. Private buyers want an empty home, and estate agents often advise asking the tenants to leave first. That is uncertain, slow and unfair to the people who live there.",
+        "Huurbaken was founded for exactly that situation. We buy the property as it is, with the tenants in place, and keep the tenancy agreements as they are."
+      ]
+    },
+    "name": {
+      "title": "Why Huurbaken?",
+      "text": "The name combines the Dutch words huur (rent) and baken (beacon). A beacon is a fixed point in the landscape that you can steer by. That is what we want to be for landlords who want to sell."
+    },
+    "values": {
+      "title": "What we stand for",
+      "items": [
+        {
+          "title": "Clear",
+          "text": "You receive a written offer with an explanation. No small print."
+        },
+        {
+          "title": "Calm",
+          "text": "No pressure and no deadlines we made up. You decide at your own pace."
+        },
+        {
+          "title": "Committed",
+          "text": "Tenants stay on the same terms. We remain available, also after the transfer."
+        }
+      ]
+    },
+    "team": {
+      "title": "The team",
+      "intro": "Your adviser knows the property from the first viewing to the notary.",
+      "note": "Fictional people, for illustration.",
+      "members": [
+        {
+          "name": "Sanne Voorbeeld",
+          "role": "Founder and managing director",
+          "bio": "Spent fifteen years in property management and saw how often sales with tenants stalled."
+        },
+        {
+          "name": "Daan Proefmans",
+          "role": "Acquisitions adviser",
+          "bio": "Your contact from first conversation to transfer. Visits every property in person."
+        },
+        {
+          "name": "Lotte Testers",
+          "role": "Valuer",
+          "bio": "Determines the value based on condition, location and the tenancy agreements."
+        },
+        {
+          "name": "Jonas Demo",
+          "role": "Tenant relations",
+          "bio": "Makes sure tenants are well informed and know who to turn to."
+        }
+      ]
+    }
+  },
+  "faq": {
+    "meta": {
+      "title": "Frequently asked questions",
+      "description": "Answers about tenants' rights, costs, timelines and the offer from Huurbaken."
+    },
+    "eyebrow": "FAQ",
+    "title": "Questions and answers",
+    "intro": "Can't find your question? Call us or leave your details and we will get in touch.",
+    "groups": [
+      {
+        "title": "Tenants",
+        "items": [
+          {
+            "q": "Do my tenants have to leave if I sell?",
+            "a": "No. A sale does not end a tenancy. On transfer, the tenancy agreements pass to us with all rights and obligations. The tenants simply stay."
+          },
+          {
+            "q": "Will the rent change?",
+            "a": "Not because of the sale. The rent and terms stay as they are in the agreement. Rent increases follow the statutory rules, just as they do now."
+          },
+          {
+            "q": "When will the tenants hear about the sale?",
+            "a": "That is up to you. It is courteous to let them know before the viewing. After the transfer, we send them a letter together with you, with our contact details."
+          }
+        ]
+      },
+      {
+        "title": "Costs and offer",
+        "items": [
+          {
+            "q": "What does it cost me to get an offer?",
+            "a": "Nothing. The conversation, the viewing and the valuation are free and without obligation."
+          },
+          {
+            "q": "Who pays the notary?",
+            "a": "We do. We also cover the legal check of the tenancy agreements. You pay no commission."
+          },
+          {
+            "q": "How do you arrive at the offer?",
+            "a": "We look at the location, the condition of the property, the tenancy agreements and the maintenance needed. You receive a written explanation with the offer."
+          }
+        ]
+      },
+      {
+        "title": "Timeline",
+        "items": [
+          {
+            "q": "How quickly can the sale be completed?",
+            "a": "Often within six to eight weeks of your acceptance. If you have another date in mind, we plan the transfer around it."
+          },
+          {
+            "q": "Do I have to decide straight away?",
+            "a": "No. Our offer is valid for four weeks. You can discuss it calmly with your family or adviser."
+          }
+        ]
+      },
+      {
+        "title": "The property",
+        "items": [
+          {
+            "q": "Do you also buy properties with overdue maintenance?",
+            "a": "Yes. We factor maintenance into the valuation. You do not need to have anything repaired beforehand."
+          },
+          {
+            "q": "My property is only partly let. Is that a problem?",
+            "a": "No. We buy let, partly let and empty homes. Feel free to mention it in the form."
+          }
+        ]
+      }
+    ],
+    "more": {
+      "title": "Another question?",
+      "text": "We are happy to answer it personally."
+    }
+  },
+  "imprint": {
+    "meta": {
+      "title": "Imprint",
+      "description": "Company details of Huurbaken (fictional)."
+    },
+    "title": "Imprint",
+    "placeholderNote": "This is sample text for a fictional company. All details are made up.",
+    "sections": [
+      {
+        "title": "Provider",
+        "body": [
+          "Huurbaken GmbH (fictional)",
+          "Musterstraße 1",
+          "00000 Musterstadt, Germany"
+        ]
+      },
+      {
+        "title": "Represented by",
+        "body": [
+          "Sanne Voorbeeld, managing director (fictional)"
+        ]
+      },
+      {
+        "title": "Contact",
+        "body": [
+          "Phone: {phone}",
+          "Email: {email}"
+        ]
+      },
+      {
+        "title": "Registration",
+        "body": [
+          "Commercial register: Amtsgericht Musterstadt, HRB 00000 (fictional)",
+          "VAT number: DE000000000 (fictional)"
+        ]
+      },
+      {
+        "title": "Responsible for content",
+        "body": [
+          "Sanne Voorbeeld, address as above (fictional)"
+        ]
+      },
+      {
+        "title": "Design and imagery",
+        "body": [
+          "The logo, illustrations and text are original work for this website. Typefaces: Fraunces and Inter (SIL Open Font License)."
+        ]
+      }
+    ]
+  },
+  "notFound": {
+    "title": "This page does not exist",
+    "text": "The link may be out of date, or there may be a typo in the address.",
+    "home": "Go to the home page",
+    "sell": "Get an offer"
   }
 }

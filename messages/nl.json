@@ -6,7 +6,11 @@
     "description": "Huurbaken koopt verhuurde woningen en appartementencomplexen rechtstreeks van de eigenaar. De huurders blijven gewoon wonen."
   },
   "common": {
-    "skipToContent": "Naar de inhoud"
+    "skipToContent": "Naar de inhoud",
+    "stepLabel": "Stap {n}",
+    "callUs": "Liever bellen?",
+    "orEmail": "of mail naar",
+    "fictionalNote": "Huurbaken is een fictief bedrijf. Alle gegevens op deze website zijn testgegevens."
   },
   "nav": {
     "homeLabel": "Huurbaken, naar de homepage",
@@ -21,6 +25,15 @@
         "short": "EN",
         "name": "English"
       }
+    },
+    "mainLabel": "Hoofdmenu",
+    "menuOpen": "Menu",
+    "menuClose": "Sluiten",
+    "links": {
+      "howItWorks": "Hoe het werkt",
+      "whatWeBuy": "Wat wij kopen",
+      "about": "Over ons",
+      "faq": "Vragen"
     }
   },
   "home": {
@@ -34,7 +47,71 @@
       "fullForm": {
         "text": "Wilt u meteen meer over uw pand vertellen?",
         "link": "Vul het uitgebreide formulier in"
+      },
+      "eyebrow": "Voor eigenaren van verhuurd vastgoed",
+      "points": [
+        "De huurders blijven, hun contracten lopen door",
+        "Schriftelijk bod, vrijblijvend en zonder kosten",
+        "Van één woning tot een hele portefeuille"
+      ],
+      "formTitle": "Vraag een vrijblijvend bod aan",
+      "formIntro": "Drie gegevens zijn genoeg om te beginnen."
+    },
+    "steps": {
+      "eyebrow": "Hoe het werkt",
+      "title": "In vier stappen naar de notaris",
+      "intro": "Geen makelaar, geen bezichtigingen met vreemden, geen onzekerheid over financiering.",
+      "link": "Lees hoe het werkt"
+    },
+    "benefits": {
+      "title": "Waarom eigenaren aan ons verkopen",
+      "items": [
+        {
+          "title": "Verkopen met huurders erin",
+          "text": "Koop breekt geen huur. Wij nemen de contracten over zoals ze zijn. Niemand hoeft te verhuizen."
+        },
+        {
+          "title": "Eén aanspreekpunt",
+          "text": "U spreekt van begin tot eind met dezelfde adviseur. Geen tussenpersonen, geen doorverwijzingen."
+        },
+        {
+          "title": "Zekerheid over de koop",
+          "text": "Wij kopen met eigen vermogen. Er is geen financieringsvoorbehoud dat de verkoop kan laten afketsen."
+        },
+        {
+          "title": "Geen kosten voor u",
+          "text": "Taxatie, juridische controle en notaris betalen wij. U betaalt geen courtage."
+        }
+      ]
+    },
+    "trust": {
+      "title": "Waar u op kunt rekenen",
+      "intro": "Duidelijke afspraken, vanaf het eerste gesprek.",
+      "facts": {
+        "response": {
+          "value": "2",
+          "label": "werkdagen tot ons eerste telefoontje"
+        },
+        "offer": {
+          "value": "10",
+          "label": "werkdagen na de bezichtiging ligt er een schriftelijk bod"
+        },
+        "costs": {
+          "label": "kosten voor u: taxatie en notaris betalen wij"
+        },
+        "units": {
+          "label": "wooneenheden in één portefeuille is voor ons geen probleem"
+        }
       }
+    },
+    "types": {
+      "title": "Wat wij kopen",
+      "intro": "Woningen die verhuurd zijn, deels verhuurd of leeg staan. In heel Nederland en in delen van Duitsland.",
+      "link": "Bekijk wat wij kopen"
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "link": "Alle vragen en antwoorden"
     }
   },
   "sell": {
@@ -43,7 +120,17 @@
       "description": "Vertel ons over uw verhuurde woning of complex. Wij nemen binnen twee werkdagen contact met u op."
     },
     "title": "Ontvang een bod op uw verhuurde vastgoed",
-    "intro": "Vul het formulier in. Wij bekijken uw gegevens en nemen binnen twee werkdagen contact met u op. Vrijblijvend en zonder kosten."
+    "intro": "Vul het formulier in. Wij bekijken uw gegevens en nemen binnen twee werkdagen contact met u op. Vrijblijvend en zonder kosten.",
+    "eyebrow": "Ontvang een bod",
+    "aside": {
+      "title": "Wat er daarna gebeurt",
+      "points": [
+        "Binnen twee werkdagen belt een adviseur u",
+        "Wij plannen samen een bezichtiging",
+        "U ontvangt een schriftelijk bod, zonder verplichtingen"
+      ],
+      "privacy": "Wij gebruiken uw gegevens alleen om contact met u op te nemen over uw pand."
+    }
   },
   "thankYou": {
     "meta": {
@@ -52,7 +139,26 @@
     },
     "title": "Bedankt, wij hebben uw gegevens ontvangen",
     "intro": "Binnen twee werkdagen neemt een van onze adviseurs contact met u op.",
-    "backHome": "Terug naar de homepage"
+    "backHome": "Terug naar de homepage",
+    "next": {
+      "title": "Wat er nu gebeurt",
+      "items": [
+        {
+          "title": "Wij bekijken uw gegevens",
+          "text": "Een adviseur leest uw aanvraag en zoekt alvast informatie over de locatie op."
+        },
+        {
+          "title": "Wij bellen u",
+          "text": "Binnen twee werkdagen nemen wij contact met u op, op het moment dat u aangaf."
+        },
+        {
+          "title": "Bezichtiging en bod",
+          "text": "Past het pand bij ons, dan plannen wij een bezichtiging. Daarna volgt een schriftelijk bod."
+        }
+      ]
+    },
+    "contact": "Vragen in de tussentijd? Bel {phone} of mail naar {email}.",
+    "learnMore": "Lees hoe het werkt"
   },
   "privacy": {
     "meta": {
@@ -209,5 +315,332 @@
       "invalidOption": "Kies een van de opties.",
       "consentRequired": "Geef toestemming om uw gegevens te verwerken."
     }
+  },
+  "footer": {
+    "tagline": "Wij kopen verhuurde woningen en complexen rechtstreeks van de eigenaar. De huurders blijven gewoon wonen.",
+    "navTitle": "Huurbaken",
+    "legalTitle": "Juridisch",
+    "contactTitle": "Contact",
+    "hours": "Maandag tot en met vrijdag, 9:00 tot 17:00",
+    "privacy": "Privacyverklaring",
+    "imprint": "Colofon",
+    "sell": "Ontvang een bod",
+    "copyright": "© Huurbaken (fictief)"
+  },
+  "ctaBand": {
+    "title": "Benieuwd wat uw pand waard is voor ons?",
+    "text": "Laat uw gegevens achter. Binnen twee werkdagen hoort u van ons. Vrijblijvend en zonder kosten.",
+    "button": "Ontvang een bod"
+  },
+  "process": {
+    "steps": [
+      {
+        "title": "Kennismaking",
+        "short": "U laat uw gegevens achter. Binnen twee werkdagen bellen wij u voor een eerste gesprek.",
+        "long": "U vult het formulier in of belt ons. Een adviseur neemt binnen twee werkdagen contact met u op en stelt een paar vragen over het pand, de huurders en uw wensen. Zo weten wij snel of wij iets voor u kunnen betekenen.",
+        "duration": "Binnen 2 werkdagen"
+      },
+      {
+        "title": "Waardebepaling",
+        "short": "Wij bekijken het pand en de huurcontracten. De huurders merken daar weinig van.",
+        "long": "Wij plannen een bezichtiging in overleg met u. Wij kijken naar de staat van het pand, de huurcontracten en de huuropbrengst. Uw huurders hoeven niets voor te bereiden. De taxatie betalen wij.",
+        "duration": "1 tot 2 weken"
+      },
+      {
+        "title": "Bod",
+        "short": "U ontvangt een schriftelijk bod met een heldere onderbouwing. Zonder verplichtingen.",
+        "long": "Binnen tien werkdagen na de bezichtiging krijgt u een schriftelijk bod. Wij leggen uit hoe het tot stand komt. U neemt de tijd die u nodig hebt. Zegt u nee, dan kost u dat niets.",
+        "duration": "Binnen 10 werkdagen"
+      },
+      {
+        "title": "Notaris",
+        "short": "Gaat u akkoord, dan regelt de notaris de overdracht. Op een datum die u past.",
+        "long": "Na uw akkoord tekenen wij een koopovereenkomst. De notaris verzorgt de overdracht en de betaling. De huurcontracten lopen ongewijzigd door; wij informeren de huurders samen met u.",
+        "duration": "Vaak 6 tot 8 weken"
+      }
+    ]
+  },
+  "howItWorks": {
+    "meta": {
+      "title": "Hoe het werkt",
+      "description": "Van eerste gesprek tot notaris in vier stappen. Zo verkoopt u uw verhuurde woning aan Huurbaken."
+    },
+    "eyebrow": "Hoe het werkt",
+    "title": "Van eerste gesprek tot notaris",
+    "intro": "Een verhuurde woning verkopen hoeft niet ingewikkeld te zijn. Zo verloopt het bij ons, stap voor stap.",
+    "durationLabel": "Doorlooptijd",
+    "tenants": {
+      "title": "En uw huurders?",
+      "text": "Huurders behouden al hun rechten. Koop breekt geen huur: het huurcontract gaat met alle voorwaarden over naar ons.",
+      "points": [
+        "Dezelfde huurprijs en dezelfde voorwaarden",
+        "Wij informeren de huurders samen met u, in een persoonlijke brief",
+        "Een vast aanspreekpunt voor onderhoud vanaf de overdracht"
+      ]
+    },
+    "costs": {
+      "title": "Wat kost het u?",
+      "text": "Niets. Wij betalen de taxatie, de juridische controle en de notaris. Ziet u af van ons bod, dan bent u ons niets verschuldigd."
+    }
+  },
+  "whatWeBuy": {
+    "meta": {
+      "title": "Wat wij kopen",
+      "description": "Huurbaken koopt verhuurde eengezinswoningen, appartementen, complexen, portefeuilles en gemengde panden."
+    },
+    "eyebrow": "Wat wij kopen",
+    "title": "Van één huurwoning tot een complete portefeuille",
+    "intro": "Wij kopen woningen die verhuurd zijn, deels verhuurd of leeg staan. Ook als er achterstallig onderhoud is.",
+    "types": [
+      {
+        "title": "Losse huurwoningen",
+        "text": "Eengezinswoningen en appartementen, ook als u er maar één verhuurt.",
+        "points": [
+          "Vrije sector en sociale huur",
+          "Ook met lopend onderhoud"
+        ]
+      },
+      {
+        "title": "Portefeuilles",
+        "text": "Meerdere woningen op verschillende adressen, in één keer verkocht.",
+        "points": [
+          "Eén bod voor het geheel",
+          "Gespreid over meerdere plaatsen"
+        ]
+      },
+      {
+        "title": "Appartementencomplexen",
+        "text": "Complete gebouwen, met of zonder splitsing in appartementsrechten.",
+        "points": [
+          "Ook met een VvE",
+          "Geheel of deels verhuurd"
+        ]
+      },
+      {
+        "title": "Gemengde panden",
+        "text": "Wonen boven een winkel of kantoor. Wij kopen het pand als geheel.",
+        "points": [
+          "Woon- en bedrijfsruimte samen",
+          "Lopende huurcontracten blijven"
+        ]
+      }
+    ],
+    "range": {
+      "title": "Een indicatie",
+      "text": "Wij bieden op losse woningen vanaf {min} en op complexen en portefeuilles tot {max} of meer. Het aantal wooneenheden is niet beperkt: ook {units} eenheden in één keer is mogelijk."
+    },
+    "criteria": {
+      "title": "Waar wij naar kijken",
+      "items": [
+        "De ligging en de staat van het pand",
+        "De huurcontracten en de huuropbrengst",
+        "Het onderhoud dat de komende jaren nodig is",
+        "Eventuele afspraken met een VvE of gemeente"
+      ]
+    },
+    "notBuy": {
+      "title": "Wat wij niet kopen",
+      "items": [
+        "Bouwgrond en projecten die nog gebouwd moeten worden",
+        "Panden zonder woonfunctie, zoals alleen kantoren of bedrijfshallen",
+        "Vakantiewoningen en recreatieparken"
+      ]
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "Over ons",
+      "description": "Huurbaken koopt verhuurd vastgoed rechtstreeks van eigenaren. Lees wie wij zijn en waar wij voor staan."
+    },
+    "eyebrow": "Over ons",
+    "title": "Een vast punt voor verhurende eigenaren",
+    "intro": "Wij kopen verhuurde woningen van particulieren en kleine beleggers. Rustig, eerlijk en met respect voor de huurders.",
+    "story": {
+      "title": "Ons verhaal",
+      "paragraphs": [
+        "Veel eigenaren verhuren al jaren een woning of een klein complex. Op een dag willen ze verkopen: om met pensioen te gaan, om een erfenis te verdelen of omdat het beheer te veel tijd kost.",
+        "Met huurders erin is dat lastig. Particuliere kopers willen een lege woning en makelaars adviseren vaak om eerst de huurders te laten vertrekken. Dat is onzeker, duurt lang en is niet eerlijk tegenover de mensen die er wonen.",
+        "Huurbaken is opgericht voor die situatie. Wij kopen het pand zoals het is, met de huurders erin, en houden de huurcontracten in stand."
+      ]
+    },
+    "name": {
+      "title": "Waarom Huurbaken?",
+      "text": "De naam combineert huur en baken. Een baken is een vast punt in het landschap waar u op kunt koersen. Dat willen wij zijn voor verhuurders die willen verkopen."
+    },
+    "values": {
+      "title": "Waar wij voor staan",
+      "items": [
+        {
+          "title": "Helder",
+          "text": "U krijgt een schriftelijk bod met een onderbouwing. Geen kleine lettertjes."
+        },
+        {
+          "title": "Rustig",
+          "text": "Geen druk en geen deadlines die wij zelf bedenken. U beslist in uw eigen tempo."
+        },
+        {
+          "title": "Betrokken",
+          "text": "Huurders blijven wonen onder dezelfde voorwaarden. Wij blijven bereikbaar, ook na de overdracht."
+        }
+      ]
+    },
+    "team": {
+      "title": "Het team",
+      "intro": "Uw adviseur kent het pand van de eerste bezichtiging tot de notaris.",
+      "note": "Fictieve personen, ter illustratie.",
+      "members": [
+        {
+          "name": "Sanne Voorbeeld",
+          "role": "Oprichter en directeur",
+          "bio": "Werkte vijftien jaar in vastgoedbeheer en zag hoe vaak verkoop met huurders vastliep."
+        },
+        {
+          "name": "Daan Proefmans",
+          "role": "Aankoopadviseur",
+          "bio": "Uw aanspreekpunt van eerste gesprek tot overdracht. Bezoekt elk pand zelf."
+        },
+        {
+          "name": "Lotte Testers",
+          "role": "Taxateur",
+          "bio": "Bepaalt de waarde op basis van de staat, de ligging en de huurcontracten."
+        },
+        {
+          "name": "Jonas Demo",
+          "role": "Huurdersrelaties",
+          "bio": "Zorgt dat huurders goed geïnformeerd zijn en weten bij wie zij terechtkunnen."
+        }
+      ]
+    }
+  },
+  "faq": {
+    "meta": {
+      "title": "Veelgestelde vragen",
+      "description": "Antwoorden over huurdersrechten, kosten, doorlooptijd en het bod van Huurbaken."
+    },
+    "eyebrow": "Veelgestelde vragen",
+    "title": "Vragen en antwoorden",
+    "intro": "Staat uw vraag er niet bij? Bel ons of laat uw gegevens achter, dan nemen wij contact met u op.",
+    "groups": [
+      {
+        "title": "Huurders",
+        "items": [
+          {
+            "q": "Moeten mijn huurders vertrekken als ik verkoop?",
+            "a": "Nee. Koop breekt geen huur. De huurcontracten gaan bij de overdracht met alle rechten en plichten over naar ons. De huurders blijven gewoon wonen."
+          },
+          {
+            "q": "Verandert er iets aan de huurprijs?",
+            "a": "Niet door de verkoop. De huurprijs en de voorwaarden blijven zoals ze in het contract staan. Huurverhogingen volgen de wettelijke regels, net als nu."
+          },
+          {
+            "q": "Wanneer horen de huurders van de verkoop?",
+            "a": "Dat bepaalt u. Voor de bezichtiging is het netjes om ze te informeren. Na de overdracht sturen wij samen met u een brief met onze contactgegevens."
+          }
+        ]
+      },
+      {
+        "title": "Kosten en bod",
+        "items": [
+          {
+            "q": "Wat kost het mij om een bod te krijgen?",
+            "a": "Niets. Het gesprek, de bezichtiging en de taxatie zijn kosteloos en vrijblijvend."
+          },
+          {
+            "q": "Wie betaalt de notaris?",
+            "a": "Wij. Ook de juridische controle van de huurcontracten nemen wij voor onze rekening. U betaalt geen courtage."
+          },
+          {
+            "q": "Hoe komt het bod tot stand?",
+            "a": "Wij kijken naar de ligging, de staat van het pand, de huurcontracten en het onderhoud dat nodig is. U krijgt een schriftelijke onderbouwing bij het bod."
+          }
+        ]
+      },
+      {
+        "title": "Doorlooptijd",
+        "items": [
+          {
+            "q": "Hoe snel kan de verkoop rond zijn?",
+            "a": "Vaak binnen zes tot acht weken na uw akkoord. Hebt u een andere datum in gedachten, dan stemmen wij de overdracht daarop af."
+          },
+          {
+            "q": "Moet ik direct beslissen?",
+            "a": "Nee. Ons bod is vier weken geldig. U kunt het rustig bespreken met uw familie of adviseur."
+          }
+        ]
+      },
+      {
+        "title": "Het pand",
+        "items": [
+          {
+            "q": "Kopen jullie ook panden met achterstallig onderhoud?",
+            "a": "Ja. Wij nemen het onderhoud mee in de waardebepaling. U hoeft vooraf niets te laten opknappen."
+          },
+          {
+            "q": "Mijn woning is maar deels verhuurd. Kan dat?",
+            "a": "Ja. Wij kopen verhuurde, deels verhuurde en lege woningen. Vermeld het gerust in het formulier."
+          }
+        ]
+      }
+    ],
+    "more": {
+      "title": "Nog een vraag?",
+      "text": "Wij beantwoorden hem graag persoonlijk."
+    }
+  },
+  "imprint": {
+    "meta": {
+      "title": "Colofon",
+      "description": "Bedrijfsgegevens van Huurbaken (fictief)."
+    },
+    "title": "Colofon",
+    "placeholderNote": "Dit is een voorbeeldtekst voor een fictief bedrijf. Alle gegevens zijn verzonnen.",
+    "sections": [
+      {
+        "title": "Aanbieder",
+        "body": [
+          "Huurbaken GmbH (fictief)",
+          "Musterstraße 1",
+          "00000 Musterstadt, Duitsland"
+        ]
+      },
+      {
+        "title": "Vertegenwoordigd door",
+        "body": [
+          "Sanne Voorbeeld, directeur (fictief)"
+        ]
+      },
+      {
+        "title": "Contact",
+        "body": [
+          "Telefoon: {phone}",
+          "E-mail: {email}"
+        ]
+      },
+      {
+        "title": "Registratie",
+        "body": [
+          "Handelsregister: Amtsgericht Musterstadt, HRB 00000 (fictief)",
+          "Btw-nummer: DE000000000 (fictief)"
+        ]
+      },
+      {
+        "title": "Verantwoordelijk voor de inhoud",
+        "body": [
+          "Sanne Voorbeeld, adres als hierboven (fictief)"
+        ]
+      },
+      {
+        "title": "Ontwerp en beeld",
+        "body": [
+          "Logo, illustraties en teksten zijn origineel werk voor deze website. Lettertypen: Fraunces en Inter (SIL Open Font License)."
+        ]
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Deze pagina bestaat niet",
+    "text": "Misschien is de link verouderd of zit er een typfout in het adres.",
+    "home": "Naar de homepage",
+    "sell": "Ontvang een bod"
   }
 }

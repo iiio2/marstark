@@ -22,11 +22,10 @@ export type PageId = keyof typeof routes;
 export const pageIds = Object.keys(routes) as PageId[];
 
 /**
- * Pages that have a route under `app/[lang]/`. Only these may be linked from
- * the sitemap; `routes.test.ts` checks this list against the folders on disk.
- * Add a page here when its folder is created.
+ * Pages that have a route under `app/[lang]/` (all of them). Only these may be
+ * linked from the sitemap; `i18n.test.ts` checks this list against the folders on disk.
  */
-export const builtPages: readonly PageId[] = ["home", "sell", "thankYou", "privacy"];
+export const builtPages: readonly PageId[] = pageIds;
 
 /** Localized path for a page, e.g. `href("howItWorks", "en")` → `/en/how-it-works`. */
 export function href(page: PageId, lang: Locale): string {
