@@ -1,26 +1,28 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Brand tokens (see AGENTS.md → Colors). Light theme only. */
+@theme {
+  --color-petrol: #0f3d3e;
+  --color-petrol-700: #1a5556;
+  --color-brick: #b4472f;
+  --color-brick-600: #9a3a25;
+  --color-beacon: #e8a93b;
+  --color-sand: #f6f1e9;
+  --color-stone: #e4ddd1;
+  --color-ink: #1b1f23;
+  --color-slate: #5b6770;
+  --color-success: #2e7d4f;
+  --color-error: #b3261e;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-sand);
+  color: var(--color-ink);
+}
+
+/* Keep focused elements clear of the fixed mobile CTA bar (StickyCta). */
+@media (width < 48rem) {
+  html {
+    scroll-padding-bottom: 6rem;
+  }
 }

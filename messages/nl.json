@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "siteName": "Huurbaken",
+    "defaultTitle": "Huurbaken: wij kopen uw verhuurde woning",
+    "titleTemplate": "%s | Huurbaken",
+    "description": "Huurbaken koopt verhuurde woningen en appartementencomplexen rechtstreeks van de eigenaar. De huurders blijven gewoon wonen."
+  },
+  "common": {
+    "skipToContent": "Naar de inhoud"
+  },
+  "nav": {
+    "homeLabel": "Huurbaken, naar de homepage",
+    "cta": "Ontvang een bod",
+    "languageLabel": "Taal",
+    "languages": {
+      "nl": {
+        "short": "NL",
+        "name": "Nederlands"
+      },
+      "en": {
+        "short": "EN",
+        "name": "English"
+      }
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "Wij kopen uw verhuurde woning",
+      "description": "Verkoop uw verhuurde woning of complex rechtstreeks aan Huurbaken. De huurders blijven, u krijgt een helder bod."
+    },
+    "hero": {
+      "title": "Uw verhuurde woning verkopen, met de huurders erin",
+      "intro": "Laat uw gegevens achter. Wij nemen binnen twee werkdagen contact met u op.",
+      "fullForm": {
+        "text": "Wilt u meteen meer over uw pand vertellen?",
+        "link": "Vul het uitgebreide formulier in"
+      }
+    }
+  },
+  "sell": {
+    "meta": {
+      "title": "Ontvang een bod",
+      "description": "Vertel ons over uw verhuurde woning of complex. Wij nemen binnen twee werkdagen contact met u op."
+    },
+    "title": "Ontvang een bod op uw verhuurde vastgoed",
+    "intro": "Vul het formulier in. Wij bekijken uw gegevens en nemen binnen twee werkdagen contact met u op. Vrijblijvend en zonder kosten."
+  },
+  "thankYou": {
+    "meta": {
+      "title": "Bedankt voor uw aanvraag",
+      "description": "Wij hebben uw gegevens ontvangen en nemen binnen twee werkdagen contact met u op."
+    },
+    "title": "Bedankt, wij hebben uw gegevens ontvangen",
+    "intro": "Binnen twee werkdagen neemt een van onze adviseurs contact met u op.",
+    "backHome": "Terug naar de homepage"
+  },
+  "privacy": {
+    "meta": {
+      "title": "Privacyverklaring",
+      "description": "Hoe Huurbaken omgaat met de gegevens die u via ons formulier achterlaat."
+    },
+    "title": "Privacyverklaring",
+    "updated": "Laatst bijgewerkt: {date}",
+    "placeholderNote": "Dit is een voorbeeldtekst voor een fictief bedrijf. Het is geen juridisch advies.",
+    "sections": [
+      {
+        "title": "Wie wij zijn",
+        "body": [
+          "Huurbaken (fictief) is verantwoordelijk voor de verwerking van uw persoonsgegevens. U bereikt ons via {email} of {phone}."
+        ]
+      },
+      {
+        "title": "Welke gegevens wij verwerken",
+        "body": [
+          "Alleen wat u zelf in ons formulier invult: uw naam, e-mailadres, telefoonnummer, de postcode en plaats van het pand en, als u die invult, het type pand, het aantal wooneenheden, de verhuursituatie, uw toelichting en uw voorkeur voor een contactmoment. Wij leggen ook vast wanneer u toestemming gaf.",
+          "Wij slaan geen IP-adres of browsergegevens op bij uw aanvraag."
+        ]
+      },
+      {
+        "title": "Waarvoor wij ze gebruiken",
+        "body": [
+          "Om contact met u op te nemen over de mogelijke verkoop van uw pand en om u een bod te doen. Wij gebruiken uw gegevens niet voor nieuwsbrieven of reclame."
+        ]
+      },
+      {
+        "title": "Grondslag",
+        "body": [
+          "Wij verwerken uw gegevens op basis van uw toestemming (artikel 6, lid 1, onder a AVG). U kunt die toestemming altijd intrekken door ons te mailen. Dat geldt niet met terugwerkende kracht."
+        ]
+      },
+      {
+        "title": "Hoe lang wij ze bewaren",
+        "body": [
+          "Komt er geen verkoop tot stand, dan verwijderen wij uw gegevens uiterlijk twaalf maanden na uw aanvraag. Bij een verkoop bewaren wij ze zo lang als de wet voorschrijft."
+        ]
+      },
+      {
+        "title": "Delen met anderen",
+        "body": [
+          "Wij verkopen uw gegevens niet en delen ze niet met derden voor hun eigen doeleinden. Alleen onze hostingpartij verwerkt ze in onze opdracht, binnen de EU."
+        ]
+      },
+      {
+        "title": "Cookies",
+        "body": [
+          "Wij plaatsen alleen een functionele cookie die uw taalkeuze onthoudt. Wij gebruiken geen tracking- of advertentiecookies."
+        ]
+      },
+      {
+        "title": "Uw rechten",
+        "body": [
+          "U mag uw gegevens inzien, laten corrigeren of laten verwijderen, en u kunt bezwaar maken tegen de verwerking. Stuur hiervoor een e-mail naar {email}. Bent u niet tevreden over hoe wij met uw gegevens omgaan, dan kunt u een klacht indienen bij de toezichthouder voor gegevensbescherming."
+        ]
+      }
+    ],
+    "cta": {
+      "text": "Klaar om uw pand aan te bieden?",
+      "link": "Naar het formulier"
+    }
+  },
+  "leadForm": {
+    "requiredHint": "Velden met een * zijn verplicht.",
+    "required": "verplicht",
+    "optional": "optioneel",
+    "fields": {
+      "name": {
+        "label": "Naam"
+      },
+      "email": {
+        "label": "E-mailadres"
+      },
+      "phone": {
+        "label": "Telefoonnummer"
+      },
+      "contact": {
+        "label": "Telefoon of e-mail",
+        "hint": "Wij gebruiken dit alleen om contact met u op te nemen over uw pand."
+      },
+      "postcode": {
+        "label": "Postcode van het pand",
+        "hint": "Bijvoorbeeld 1234 AB of 10115."
+      },
+      "city": {
+        "label": "Plaats"
+      },
+      "propertyType": {
+        "label": "Type vastgoed",
+        "placeholder": "Maak een keuze"
+      },
+      "units": {
+        "label": "Aantal wooneenheden"
+      },
+      "tenantsInPlace": {
+        "label": "Is het pand verhuurd?"
+      },
+      "message": {
+        "label": "Toelichting",
+        "hint": "Bijvoorbeeld de staat van het pand of uw gewenste termijn."
+      },
+      "contactTime": {
+        "label": "Wanneer kunnen wij u het best bellen?",
+        "placeholder": "Geen voorkeur"
+      },
+      "consent": {
+        "label": "Toestemming",
+        "before": "Ik ga akkoord met de verwerking van mijn gegevens zoals beschreven in de ",
+        "link": "privacyverklaring",
+        "after": ".",
+        "newTab": "(opent in een nieuw tabblad)"
+      },
+      "honeypot": {
+        "label": "Laat dit veld leeg"
+      }
+    },
+    "options": {
+      "propertyType": {
+        "single_family": "Eengezinswoning",
+        "apartment": "Appartement",
+        "apartment_building": "Appartementencomplex",
+        "portfolio": "Portefeuille (meerdere panden)",
+        "mixed_use": "Gemengd (wonen en winkel/kantoor)",
+        "other": "Anders"
+      },
+      "tenantsInPlace": {
+        "yes": "Ja, volledig verhuurd",
+        "no": "Nee, leegstaand",
+        "partly": "Gedeeltelijk verhuurd"
+      },
+      "contactTime": {
+        "morning": "Ochtend (9:00 tot 12:00)",
+        "afternoon": "Middag (12:00 tot 17:00)",
+        "evening": "Begin van de avond (17:00 tot 19:00)",
+        "anytime": "Maakt niet uit"
+      }
+    },
+    "submit": "Ontvang een bod",
+    "pending": "Bezig met versturen…",
+    "errorSummary": "Controleer de volgende velden:",
+    "serverError": "Het versturen is niet gelukt. Uw gegevens staan nog in het formulier. Probeer het opnieuw of bel ons op {phone}.",
+    "errors": {
+      "required": "Dit veld is verplicht.",
+      "tooShort": "Dit is te kort.",
+      "tooLong": "Dit is te lang.",
+      "invalidEmail": "Vul een geldig e-mailadres in, bijvoorbeeld naam@voorbeeld.nl.",
+      "invalidPhone": "Vul een geldig telefoonnummer in, bijvoorbeeld 020 000 0000.",
+      "invalidContact": "Vul een geldig telefoonnummer of e-mailadres in.",
+      "invalidPostcode": "Vul een geldige postcode in, bijvoorbeeld 1234 AB of 10115.",
+      "invalidUnits": "Vul een heel getal in vanaf 1.",
+      "invalidOption": "Kies een van de opties.",
+      "consentRequired": "Geef toestemming om uw gegevens te verwerken."
+    }
+  }
+}

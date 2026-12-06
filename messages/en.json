@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "siteName": "Huurbaken",
+    "defaultTitle": "Huurbaken: we buy your rented property",
+    "titleTemplate": "%s | Huurbaken",
+    "description": "Huurbaken buys rented homes and apartment buildings directly from their owners. Your tenants simply stay."
+  },
+  "common": {
+    "skipToContent": "Skip to content"
+  },
+  "nav": {
+    "homeLabel": "Huurbaken, go to the home page",
+    "cta": "Get an offer",
+    "languageLabel": "Language",
+    "languages": {
+      "nl": {
+        "short": "NL",
+        "name": "Nederlands"
+      },
+      "en": {
+        "short": "EN",
+        "name": "English"
+      }
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "We buy your rented property",
+      "description": "Sell your rented home or building directly to Huurbaken. Your tenants stay, you get a clear offer."
+    },
+    "hero": {
+      "title": "Sell your rented property with the tenants in place",
+      "intro": "Leave your details. We will contact you within two working days.",
+      "fullForm": {
+        "text": "Would you like to tell us more about your property right away?",
+        "link": "Fill in the full form"
+      }
+    }
+  },
+  "sell": {
+    "meta": {
+      "title": "Get an offer",
+      "description": "Tell us about your rented home or building. We will contact you within two working days."
+    },
+    "title": "Get an offer for your rented property",
+    "intro": "Fill in the form. We review your details and contact you within two working days. No obligation and no cost."
+  },
+  "thankYou": {
+    "meta": {
+      "title": "Thank you for your request",
+      "description": "We have received your details and will contact you within two working days."
+    },
+    "title": "Thank you, we have received your details",
+    "intro": "One of our advisers will contact you within two working days.",
+    "backHome": "Back to the home page"
+  },
+  "privacy": {
+    "meta": {
+      "title": "Privacy policy",
+      "description": "How Huurbaken handles the details you leave through our form."
+    },
+    "title": "Privacy policy",
+    "updated": "Last updated: {date}",
+    "placeholderNote": "This is sample text for a fictional company. It is not legal advice.",
+    "sections": [
+      {
+        "title": "Who we are",
+        "body": [
+          "Huurbaken (fictional) is responsible for processing your personal data. You can reach us at {email} or {phone}."
+        ]
+      },
+      {
+        "title": "What we collect",
+        "body": [
+          "Only what you enter in our form: your name, email address, phone number, the property's postcode and town and, if you provide them, the property type, number of units, letting situation, your message and your preferred contact time. We also record when you gave consent.",
+          "We do not store your IP address or browser details with your request."
+        ]
+      },
+      {
+        "title": "What we use it for",
+        "body": [
+          "To contact you about the possible sale of your property and to make you an offer. We do not use your details for newsletters or advertising."
+        ]
+      },
+      {
+        "title": "Legal basis",
+        "body": [
+          "We process your details on the basis of your consent (Article 6(1)(a) GDPR). You can withdraw your consent at any time by emailing us. Withdrawal does not apply retroactively."
+        ]
+      },
+      {
+        "title": "How long we keep it",
+        "body": [
+          "If no sale takes place, we delete your details no later than twelve months after your request. If a sale does take place, we keep them for as long as the law requires."
+        ]
+      },
+      {
+        "title": "Sharing",
+        "body": [
+          "We do not sell your details or share them with third parties for their own purposes. Only our hosting provider processes them on our behalf, within the EU."
+        ]
+      },
+      {
+        "title": "Cookies",
+        "body": [
+          "We only set one functional cookie that remembers your language choice. We do not use tracking or advertising cookies."
+        ]
+      },
+      {
+        "title": "Your rights",
+        "body": [
+          "You may access, correct or delete your details, and you can object to their processing. To do so, email {email}. If you are unhappy with how we handle your details, you can complain to the data protection supervisory authority."
+        ]
+      }
+    ],
+    "cta": {
+      "text": "Ready to offer your property?",
+      "link": "Go to the form"
+    }
+  },
+  "leadForm": {
+    "requiredHint": "Fields marked * are required.",
+    "required": "required",
+    "optional": "optional",
+    "fields": {
+      "name": {
+        "label": "Name"
+      },
+      "email": {
+        "label": "Email address"
+      },
+      "phone": {
+        "label": "Phone number"
+      },
+      "contact": {
+        "label": "Phone or email",
+        "hint": "We only use this to contact you about your property."
+      },
+      "postcode": {
+        "label": "Property postcode",
+        "hint": "For example 1234 AB or 10115."
+      },
+      "city": {
+        "label": "Town or city"
+      },
+      "propertyType": {
+        "label": "Property type",
+        "placeholder": "Please choose"
+      },
+      "units": {
+        "label": "Number of units"
+      },
+      "tenantsInPlace": {
+        "label": "Are there tenants in place?"
+      },
+      "message": {
+        "label": "Additional details",
+        "hint": "For example the condition of the property or your preferred timeline."
+      },
+      "contactTime": {
+        "label": "When is the best time to call you?",
+        "placeholder": "No preference"
+      },
+      "consent": {
+        "label": "Consent",
+        "before": "I agree to the processing of my details as described in the ",
+        "link": "privacy policy",
+        "after": ".",
+        "newTab": "(opens in a new tab)"
+      },
+      "honeypot": {
+        "label": "Leave this field empty"
+      }
+    },
+    "options": {
+      "propertyType": {
+        "single_family": "House",
+        "apartment": "Flat",
+        "apartment_building": "Apartment building",
+        "portfolio": "Portfolio (several properties)",
+        "mixed_use": "Mixed use (residential and retail/office)",
+        "other": "Other"
+      },
+      "tenantsInPlace": {
+        "yes": "Yes, fully let",
+        "no": "No, vacant",
+        "partly": "Partly let"
+      },
+      "contactTime": {
+        "morning": "Morning (9:00 to 12:00)",
+        "afternoon": "Afternoon (12:00 to 17:00)",
+        "evening": "Early evening (17:00 to 19:00)",
+        "anytime": "Any time"
+      }
+    },
+    "submit": "Get an offer",
+    "pending": "Sending…",
+    "errorSummary": "Please check the following fields:",
+    "serverError": "Something went wrong while sending. Your details are still in the form. Please try again or call us on {phone}.",
+    "errors": {
+      "required": "This field is required.",
+      "tooShort": "This is too short.",
+      "tooLong": "This is too long.",
+      "invalidEmail": "Enter a valid email address, for example name@example.com.",
+      "invalidPhone": "Enter a valid phone number, for example 020 000 0000.",
+      "invalidContact": "Enter a valid phone number or email address.",
+      "invalidPostcode": "Enter a valid postcode, for example 1234 AB or 10115.",
+      "invalidUnits": "Enter a whole number of 1 or more.",
+      "invalidOption": "Choose one of the options.",
+      "consentRequired": "Please give your consent so we can process your details."
+    }
+  }
+}
