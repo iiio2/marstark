@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type MouseEvent } from "react";
 import Icon from "./Icon";
 import { pageFromPathname, type PageId } from "@/lib/i18n/routes";
 import { navDirection } from "@/lib/page-transitions";
@@ -16,17 +16,39 @@ type Props = {
 };
 
 const MENU_ID = "mobile-menu";
+/** Skip-link target in app/[lang]/layout.tsx (has tabIndex={-1}). */
+const MAIN_ID = "main";
 
 /**
  * Main navigation. Inline links from 1024px; below that a disclosure menu
  * (real <button> with aria-expanded). Opening moves focus to the first link,
  * Esc or a click outside closes it and returns focus to the button.
+ * Choosing a link hides the panel, so focus moves on with it: back to the
+ * button when the link is the current page, to <main> once a new page renders.
  */
 export default function SiteNav({ items, cta, labels }: Props) {
-  const current = pageFromPathname(usePathname())?.page;
+  const pathname = usePathname();
+  const current = pageFromPathname(pathname)?.page;
   const [open, setOpen] = useState(false);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
+  const focusMainOnNavigate = useRef(false);
+
+  // Runs once the new page has rendered (pathname changes in the same commit).
+  // preventScroll leaves scroll position to the router.
+  useEffect(() => {
+    if (!focusMainOnNavigate.current) return;
+    focusMainOnNavigate.current = false;
+    document.getElementById(MAIN_ID)?.focus({ preventScroll: true });
+  }, [pathname]);
+
+  const onMenuLinkClick = (event: MouseEvent<HTMLAnchorElement>, page: PageId) => {
+    // Modified clicks open a new tab or window: this page and its menu stay as they are.
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    setOpen(false);
+    if (page === current) buttonRef.current?.focus();
+    else focusMainOnNavigate.current = true;
+  };
 
   useEffect(() => {
     if (!open) return;
@@ -99,7 +121,7 @@ export default function SiteNav({ items, cta, labels }: Props) {
                 <Link
                   href={item.href}
                   transitionTypes={navDirection(current, item.page)}
-                  onClick={() => setOpen(false)}
+                  onClick={(event) => onMenuLinkClick(event, item.page)}
                   aria-current={item.page === current ? "page" : undefined}
                   className="flex min-h-12 items-center justify-between py-3 text-lg font-medium text-ink hover:text-petrol aria-[current=page]:text-petrol"
                 >
@@ -112,7 +134,7 @@ export default function SiteNav({ items, cta, labels }: Props) {
           <Link
             href={cta.href}
             transitionTypes={navDirection(current, "sell")}
-            onClick={() => setOpen(false)}
+            onClick={(event) => onMenuLinkClick(event, "sell")}
             className="mt-4 flex min-h-12 items-center justify-center rounded-md bg-brick px-5 font-semibold text-white hover:bg-brick-600"
           >
             {cta.label}

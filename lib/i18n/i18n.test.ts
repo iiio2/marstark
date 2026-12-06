@@ -2,7 +2,7 @@ import { strict as assert } from "node:assert";
 import { describe, it } from "node:test";
 import { negotiateLocale, parseAcceptLanguage } from "./negotiate.ts";
 import { existsSync } from "node:fs";
-import { builtPages, href, localizedRedirects, localizedRewrites, pageFromPathname, pageIdFromSlug, pageIds, routes } from "./routes.ts";
+import { builtPages, href, localizedRedirects, localeSwitchHref, localizedRewrites, pageFromPathname, pageIdFromSlug, pageIds, routes } from "./routes.ts";
 import { formatCurrency, formatMessage } from "./format.ts";
 
 describe("negotiateLocale", () => {
@@ -53,6 +53,21 @@ describe("routes", () => {
     assert.deepEqual(pageFromPathname("/nl/verkopen/extra"), { lang: "nl", page: undefined });
     assert.equal(pageFromPathname("/"), null);
     assert.equal(pageFromPathname(null), null);
+  });
+  it("switches to the same page in another locale", () => {
+    assert.equal(localeSwitchHref("/en/how-it-works", "nl"), "/nl/hoe-het-werkt");
+    assert.equal(localeSwitchHref("/nl/hoe-het-werkt", "en"), "/en/how-it-works");
+    assert.equal(localeSwitchHref("/en", "nl"), "/nl");
+    assert.equal(localeSwitchHref("/nl/verkopen", "nl"), "/nl/verkopen");
+  });
+  it("keeps an unknown path when switching locale, so a 404 stays a 404", () => {
+    assert.equal(localeSwitchHref("/en/does-not-exist", "nl"), "/nl/does-not-exist");
+    assert.equal(localeSwitchHref("/nl/verkopen/extra", "en"), "/en/verkopen/extra");
+    assert.equal(localeSwitchHref("/en/does-not-exist", "en"), "/en/does-not-exist");
+  });
+  it("falls back to the home page for paths without a locale", () => {
+    assert.equal(localeSwitchHref("/", "en"), "/en");
+    assert.equal(localeSwitchHref(null, "nl"), "/nl");
   });
   it("lists exactly the pages that have a route folder", () => {
     const appDir = new URL("../../app/[lang]/", import.meta.url);

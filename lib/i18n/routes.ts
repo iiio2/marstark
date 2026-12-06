@@ -52,6 +52,20 @@ export function pageFromPathname(
   return { lang: first, page: slug === "" ? "home" : pageIdFromSlug(slug) };
 }
 
+/**
+ * Target of the language switch: the same page in `lang`. An unknown path
+ * under a locale (a 404) keeps its remainder, so `/en/does-not-exist` →
+ * `/nl/does-not-exist` shows the same 404 in the other language. Paths
+ * without a locale fall back to the home page.
+ */
+export function localeSwitchHref(pathname: string | null | undefined, lang: Locale): string {
+  const match = pageFromPathname(pathname);
+  if (!match) return href("home", lang);
+  if (match.page) return href(match.page, lang);
+  const rest = (pathname ?? "").split("/").filter(Boolean).slice(1);
+  return `/${lang}/${rest.join("/")}`;
+}
+
 type Rewrite = { source: string; destination: string };
 type Redirect = Rewrite & { permanent: boolean };
 

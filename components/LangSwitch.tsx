@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { LOCALE_COOKIE, locales, type Locale } from "@/lib/i18n/config";
-import { href, pageFromPathname } from "@/lib/i18n/routes";
+import { localeSwitchHref } from "@/lib/i18n/routes";
 
 type Props = {
   lang: Locale;
@@ -18,8 +18,7 @@ const ONE_YEAR = 60 * 60 * 24 * 365;
  * remembers the choice in the NEXT_LOCALE cookie that proxy.ts reads.
  */
 export default function LangSwitch({ lang, label, languages }: Props) {
-  // Unknown paths (404s) fall back to the other language's home page.
-  const page = pageFromPathname(usePathname())?.page ?? "home";
+  const pathname = usePathname();
 
   return (
     <nav aria-label={label}>
@@ -27,7 +26,7 @@ export default function LangSwitch({ lang, label, languages }: Props) {
         {locales.map((l) => (
           <li key={l}>
             <a
-              href={href(page, l)}
+              href={localeSwitchHref(pathname, l)}
               hrefLang={l}
               lang={l}
               aria-current={l === lang ? "true" : undefined}

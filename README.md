@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Huurbaken
 
-## Getting Started
+Marketing and lead-generation website for Huurbaken, a fictional company that buys rented homes
+directly from their owners. Bilingual (Dutch, English). All content is test data.
 
-First, run the development server:
+Built with Next.js 16, React 19, Tailwind CSS v4, PostgreSQL and Drizzle ORM.
+
+## Requirements
+
+- **Node.js 22.18 or newer** (the tests run TypeScript files directly with `node --test`)
+- **pnpm 11** (`corepack enable` picks up the version pinned in `package.json`)
+- **Docker** for the local Postgres database (or any Postgres 17 you can reach)
+
+## Setup
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+# 1. Install dependencies
+pnpm install
+
+# 2. Create your local env file
+cp .env.example .env.local
+
+# 3. Start Postgres
+docker compose up -d
+
+# 4. Create the database tables
+pnpm db:migrate
+
+# 5. Start the dev server
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. You'll be redirected to `/nl` or `/en`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The defaults in `.env.example` match `docker-compose.yml`, so you only need to edit `.env.local`
+if you use a different database.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Variable | Purpose |
+|---|---|
+| `DATABASE_URL` | Postgres connection string |
+| `NEXT_PUBLIC_SITE_URL` | Base URL for canonical links, hreflang, sitemap and robots.txt |
 
-## Learn More
+The site builds and renders without a database. You only need Postgres to submit the lead form.
 
-To learn more about Next.js, take a look at the following resources:
+## Scripts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Command | What it does |
+|---|---|
+| `pnpm dev` | Dev server on http://localhost:3000 |
+| `pnpm build` | Production build |
+| `pnpm start` | Serve the production build |
+| `pnpm lint` | ESLint |
+| `pnpm typecheck` | TypeScript check (`tsc --noEmit`) |
+| `pnpm test` | Unit tests (i18n and dictionaries) |
+| `pnpm db:generate` | Generate a SQL migration after editing `db/schema.ts` |
+| `pnpm db:migrate` | Apply pending migrations |
+| `pnpm db:studio` | Browse the database in Drizzle Studio |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Before you push, run:
 
-## Deploy on Vercel
+```bash
+pnpm lint && pnpm typecheck && pnpm test && pnpm build
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Checking submitted leads
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Submit the form at `/nl/verkopen` or `/en/sell`, then open `pnpm db:studio` and look at the
+`leads` table.
+
+## Project layout
+
+```
+app/[lang]/        Pages, one folder per route, under the locale segment
+components/        Shared UI and page sections
+lib/i18n/          Locales and the localized route map
+lib/leads.ts       Saves leads to the database
+db/                Drizzle client and schema
+drizzle/           Generated SQL migrations (committed)
+messages/          Dutch and English copy (nl.json, en.json)
+public/brand/      Logo files
+```
+
